@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidad · Solo el 1 %</title>
+<meta name="description" content="Política de privacidad de la web del reto diario y de la herramienta interna de gestión del canal Solo el 1 %.">
+<meta name="theme-color" content="#140A33">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icono-192.png" type="image/png">
+<link rel="stylesheet" href="estilos.css">
+<style>
+  .legal { font-weight: 400; line-height: 1.6; font-size: 15px; }
+  .legal h1 { font-size: 26px; line-height: 1.2; margin: 24px 0 4px; font-weight: 700; }
+  .legal h2 { font-size: 18px; color: var(--menta); margin: 28px 0 6px; font-weight: 700; }
+  .legal p, .legal li { color: rgba(255, 255, 255, .88); }
+  .legal ul { padding-left: 20px; }
+  .legal li { margin: 6px 0; }
+  .legal a { color: var(--amarillo); }
+  .legal code { font-size: 13px; background: var(--tarjeta); padding: 1px 6px; border-radius: 6px; }
+  .legal .fecha { color: var(--suave); font-size: 13px; margin: 0 0 20px; }
+  .legal .volver { display: inline-block; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="fondo" aria-hidden="true"><span></span><span></span><span></span></div>
+<main class="legal">
+  <h1>Política de privacidad</h1>
+  <p class="fecha">Solo el 1 % · Última actualización: 10 de diciembre de 2026</p>
+
+  <p>Esta página explica qué datos tratan la web del reto diario (<a href="./">soloel1quiz.github.io</a>) y
+  <strong>mcp-youtube</strong>, la herramienta interna con la que el titular del canal de YouTube
+  «Solo el 1 %» (<a href="https://www.youtube.com/@soloel1quiz">@soloel1quiz</a>) gestiona su propio canal.</p>
+
+  <h2>1. La web del reto diario</h2>
+  <p>La web no tiene cuentas, formularios, cookies, publicidad ni analítica. Tu racha y tus resultados se guardan
+  solo en tu dispositivo (almacenamiento local del navegador) y no se envían a ningún sitio. Puedes borrarlos
+  borrando los datos del sitio en tu navegador.</p>
+  <p>La web está alojada en GitHub Pages. GitHub puede registrar datos técnicos de las visitas, como la dirección
+  IP, según su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.</p>
+
+  <h2>2. La herramienta mcp-youtube</h2>
+  <p>mcp-youtube es un programa de uso personal: solo lo usa el titular del canal, en su propio ordenador y con su
+  propia cuenta de Google. No es un servicio abierto al público y nadie más inicia sesión en él.
+  Se conecta a las API oficiales de Google con estos permisos:</p>
+  <ul>
+    <li><strong>YouTube Data API</strong> (<code>youtube.force-ssl</code>): leer los vídeos, listas de reproducción
+      y comentarios del canal propio y, solo cuando el titular lo aprueba expresamente en cada caso, cambiar títulos,
+      descripciones, miniaturas o listas de reproducción y responder comentarios como el canal.</li>
+    <li><strong>YouTube Analytics API</strong> (<code>yt-analytics.readonly</code>): leer las estadísticas del
+      canal propio (visualizaciones, tiempo de visualización, retención, fuentes de tráfico y países), que YouTube
+      da siempre agregadas, sin identificar a ningún espectador.</li>
+    <li><strong>Google Drive</strong> (<code>drive.file</code>): crear y actualizar un único documento con el resumen
+      diario de estadísticas en el Drive del titular. Con este permiso la herramienta no puede ver ningún otro archivo.</li>
+  </ul>
+
+  <h2>3. Para qué se usan esos datos</h2>
+  <p>Solo para que el titular consulte las estadísticas de su canal y lo gestione. No se usan para publicidad,
+  no se crean perfiles de nadie y no se venden ni se ceden.</p>
+  <p>El titular consulta la herramienta a través de un asistente de inteligencia artificial (Claude, de Anthropic),
+  que recibe los datos que el titular le pide en cada consulta, únicamente para responderle. Fuera de eso, los datos
+  no se comparten con nadie.</p>
+
+  <h2>4. Dónde se guardan</h2>
+  <ul>
+    <li>Los permisos de acceso de Google (tokens) se guardan solo en el ordenador del titular, fuera de cualquier
+      repositorio, y nunca se publican.</li>
+    <li>En ese mismo ordenador queda un historial de los cambios que el titular aprueba (por ejemplo, el título
+      anterior y el nuevo de un vídeo). Si el cambio es una respuesta a un comentario, el historial guarda el nombre
+      público de quien lo escribió, el texto del comentario y la respuesta del canal.</li>
+    <li>El resumen diario de estadísticas se guarda en el Google Drive del titular.</li>
+  </ul>
+  <p>No hay servidores propios ni bases de datos en internet. El titular puede borrar estos datos en cualquier momento.</p>
+
+  <h2>5. Retirar el acceso</h2>
+  <p>El acceso de mcp-youtube a una cuenta de Google se puede retirar en cualquier momento desde
+  <a href="https://myaccount.google.com/permissions">la página de permisos de tu cuenta de Google</a>.</p>
+
+  <h2>6. Servicios de Google y de YouTube</h2>
+  <p>mcp-youtube usa los servicios de API de YouTube. Al usarlos se aplican las
+  <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a> y la
+  <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.
+  El uso de la información recibida de las API de Google cumple la
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los
+  servicios de API de Google</a>, incluidos sus requisitos de uso limitado.</p>
+
+  <h2>7. Cambios y contacto</h2>
+  <p>Si esta política cambia, se actualizará esta página y su fecha. Para cualquier duda sobre privacidad, deja un
+  comentario en el <a href="https://www.youtube.com/@soloel1quiz">canal de YouTube</a>.</p>
+
+  <a class="volver" href="./">← Volver al reto diario</a>
+</main>
+</body>
+</html>
