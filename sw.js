@@ -1,8 +1,9 @@
 /* Service worker: la web funciona sin conexión una vez abierta.
    Retos (datos/retos.json): primero la red, y si no hay, la copia guardada. Resto: primero la copia. */
-const CACHE = "soloel1-fd444426fa";
+const CACHE = "soloel1-72ceacde87";
 const BASE = ["./", "index.html", "estilos.css", "app.js", "manifest.webmanifest",
-  "fuentes/Poppins-Bold.ttf", "icono-192.png", "icono-512.png", "datos/retos.json"];
+  "fuentes/Poppins-Bold.ttf", "icono-192.png", "icono-512.png", "datos/retos.json",
+  "sonidos/acierto.mp3", "sonidos/fallo.mp3", "sonidos/tic.mp3", "sonidos/final.mp3"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));
